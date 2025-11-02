@@ -1,0 +1,35 @@
+# Compiled binaries
+pregel_shortest_path
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# CMake build directories
+build/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Temporary files
+*.tmp
+*.log
+
